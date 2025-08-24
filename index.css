@@ -1,0 +1,109 @@
+ header {
+      text-align: center;
+      background-color: #2c3e50;
+      color: white;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+    header p {
+      font-size: 16px;
+      margin-top: 8px;
+    }
+    body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #4a90e2;
+    color: #fff;
+    padding: 2rem 1rem 1rem 1rem;
+    text-align: center;
+}
+
+.registration-form {
+    background: #fff;
+    max-width: 400px;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.registration-form label {
+    font-weight: bold;
+}
+
+.registration-form input {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.registration-form button {
+    background: #4a90e2;
+    color: #fff;
+    border: none;
+    padding: 0.75rem;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.registration-form button:hover {
+    background: #357ab8;
+}
+.display-section {
+    max-width: 700px;
+    margin: 2rem auto;
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+.display-section h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+#studentsTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#studentsTable th, #studentsTable td {
+    border: 1px solid #ddd;
+    padding: 0.75rem;
+    text-align: center;
+}
+
+#studentsTable th {
+    background-color: #4a90e2;
+    color: #fff;
+}
+#studentsTable button {
+    margin: 0 2px;
+    padding: 4px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+#studentsTable .edit-btn {
+    background: #f1c40f;
+    color: #fff;
+}
+#studentsTable .delete-btn {
+    background: #e74c3c;
+    color: #fff;
+}
